@@ -31,6 +31,7 @@ todosApi.MapGet("/{id}", async Task<Results<Ok<Todo>, NotFound>> (int id, AppDbC
         ? TypedResults.Ok(todo)
         : TypedResults.NotFound())
     .WithName("GetTodoById");
+app.MapGet("/hello", () => "Hello from GitHub Actions!");
 
 app.Run();
 
